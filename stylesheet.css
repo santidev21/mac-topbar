@@ -15,19 +15,6 @@
     -minimum-hpadding: 6px;
 }
 
-/* Menús de la app (File, Edit…) */
-.mac-topbar-menu {
-    font-weight: normal;
-    -natural-hpadding: 8px;
-    -minimum-hpadding: 4px;
-}
-
-.mac-topbar-shortcut {
-    padding-left: 24px;
-    color: rgba(255, 255, 255, 0.55);
-    font-feature-settings: "tnum";
-}
-
 /* Diálogo Forzar salida */
 .mac-topbar-forcequit-title {
     font-weight: bold;

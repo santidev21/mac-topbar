@@ -1,4 +1,4 @@
-// Utilidades sobre ventanas compartidas por el nombre de app y el menú global.
+// Utilidades sobre ventanas usadas por el nombre de la app.
 
 import Meta from 'gi://Meta';
 
