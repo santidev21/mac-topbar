@@ -26,8 +26,8 @@
   - Restart, Shut Down, and Log Out show GNOME's normal confirmation dialog first.
   - Force Quit opens a dialog that lists the running apps and kills the selected one.
 - **Active app name** in bold, with Hide and Quit options. Works with every app.
-- **Frosted glass menus**: every top bar menu (calendar and notifications, Quick Settings, the
-  and the logo menu) gets a live blurred background with a translucent dark tint, the same
+- **Frosted glass menus**: every top bar menu (calendar and notifications, Quick Settings and the
+  logo menu) gets a live blurred background with a translucent dark tint, the same
   look as [Glass Dock](https://github.com/santidev21/glass-dock). In the Overview they stay opaque.
 - **Activities button** moves to the right side of the panel, before the status icons.
 - Spanish and English labels, following the system language.
